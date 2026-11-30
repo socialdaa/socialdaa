@@ -105,6 +105,7 @@ export function UrgencySection() {
       growth: "135K",
       timeline: "3 months",
       initials: "DC",
+      image: chen,
     },
     {
       name: "drramyaja_smiles",
@@ -117,6 +118,7 @@ export function UrgencySection() {
       timeline: "1.5 months",
       timelineIsIllustrative: true,
       initials: "DR",
+      image: ramyaja,
     },
     {
       name: "drsmahalakshmi",
@@ -129,6 +131,7 @@ export function UrgencySection() {
       timeline: "100K in 17 reels",
       timelineIsIllustrative: true,
       initials: "DM",
+      image: mahalakshmi,
     },
     {
       name: "varifiedva",
@@ -141,6 +144,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "VV",
+      image: varifiedva,
     },
     {
       name: "dr.manodarshini_manimaran",
@@ -153,6 +157,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "DM",
+      image: manodarshini,
     },
     {
       name: "naren_sage",
@@ -164,6 +169,7 @@ export function UrgencySection() {
       growth: "152K",
       timeline: "6 months",
       initials: "NS",
+      image: naren,
     },
     {
       name: "karupatti_murali",
@@ -176,6 +182,7 @@ export function UrgencySection() {
       timeline: "1 Month",
       timelineIsIllustrative: true,
       initials: "KM",
+      image: karupatti,
     },
     {
       name: "diademstore.in",
@@ -188,6 +195,7 @@ export function UrgencySection() {
       timeline: "100K in 30 reels",
       timelineIsIllustrative: true,
       initials: "DS",
+      image: diadem,
     },
     {
       name: "nutritionist_sandhyamanian",
@@ -200,6 +208,7 @@ export function UrgencySection() {
       timeline: "3 months",
       timelineIsIllustrative: true,
       initials: "NS",
+      image: nutritionist,
     },
     {
       name: "suchitra_raghavan",
@@ -212,6 +221,7 @@ export function UrgencySection() {
       timeline: "1.5 months",
       timelineIsIllustrative: true,
       initials: "SR",
+      image: suchitra,
     },
     {
       name: "choice.of.sudha",
@@ -224,6 +234,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "CS",
+      image: choiceofsudha,
     },
     {
       name: "drlokesh_plasticsurgeon",
@@ -235,6 +246,7 @@ export function UrgencySection() {
       growth: "159K",
       timeline: "150 videos",
       initials: "DL",
+      image: lokesh,
     },
     {
       name: "dr_nishaa",
@@ -247,6 +259,7 @@ export function UrgencySection() {
       timeline: "100K in 25 reels",
       timelineIsIllustrative: true,
       initials: "DN",
+      image: nishaa,
     },
     {
       name: "shreevarma_tamil",
@@ -259,6 +272,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "ST",
+      image: shreevarma,
     },
     {
       name: "_growwithmani",
@@ -271,6 +285,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "GM",
+      image: growwithmani,
     },
     {
       name: "dr.swati_nethaji",
@@ -295,6 +310,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "PR",
+      image: pothys,
     },
     {
       name: "iamdoctorfarmer",
@@ -307,6 +323,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "DF",
+      image: iamdoctorfarmer,
     },
     {
       name: "Dr. Abinaya Vijayan",
@@ -318,6 +335,7 @@ export function UrgencySection() {
       growth: "171K",
       timeline: "29 reels",
       initials: "AV",
+      image: abinaya,
     },
     {
       name: "Tech with Kavitha",
@@ -330,6 +348,7 @@ export function UrgencySection() {
       timeline: "100K in 17 videos",
       timelineIsIllustrative: true,
       initials: "TK",
+      image: techwithkavitha,
     },
   ];
   const [growthIndex, setGrowthIndex] = useState(19);
@@ -748,8 +767,7 @@ export function WorkSection({ onApply }) {
     {
       name: "Dr. Sakthivel Sivasubramanian",
       role: "100K in 13 reels · Chief Endocrinologist",
-      file:
-        "100k in 13 Reels 😭❤️Sakthiiii sir you beauty! The Universe gave you what you exactly wanted.You.mp4",
+      file: "100k in 13 Reels 😭❤️Sakthiiii sir you beauty! The Universe gave you what you exactly wanted.You.mp4",
     },
     {
       name: "Dr. Surya",
@@ -957,9 +975,7 @@ export function WorkSection({ onApply }) {
                       Math.max(videoProgress[index].duration, 1),
                     )}
                     aria-label={`Seek ${video.name} video`}
-                    onChange={(event) =>
-                      seekVideo(index, event.target.value)
-                    }
+                    onChange={(event) => seekVideo(index, event.target.value)}
                   />
                 </div>
               </div>

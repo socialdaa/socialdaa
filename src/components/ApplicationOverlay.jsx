@@ -416,7 +416,7 @@ export default function ApplicationOverlay({ open, onClose }) {
               <option>₹20 lakh – ₹30 lakhs (Monthly)</option>
               <option>₹30 lakh – ₹40 lakhs (Monthly)</option>
               <option>₹40 lakh – ₹50 lakhs (Monthly)</option>
-              <option>₹50 lakh – ₹1 crore (Monthly)</option>
+              <option>₹50 lakh – ₹1 crore (Monthly)</option>  
             </select>
 
             <label>
