@@ -105,7 +105,7 @@ export function UrgencySection() {
       growth: "135K",
       timeline: "3 months",
       initials: "DC",
-      image: chen,
+      // image: chen,
     },
     {
       name: "drramyaja_smiles",
