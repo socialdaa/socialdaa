@@ -11,6 +11,7 @@ import chenImage from "../assets/chen.jpg";
 import ramyajaImage from "../assets/ramyaja.jpg";
 import mahalakshmiImage from "../assets/mahalakshmi.jpg";
 import varifiedvaImage from "../assets/varifiedva.jpg";
+import manimaranImage from "../assets/manimaran.jpg";
 import narenImage from "../assets/naren.jpg";
 import karupattiImage from "../assets/karupatti.jpg";
 import diademImage from "../assets/diademstore.jpg";
@@ -174,6 +175,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "DM",
+      image: manimaranImage,
     },
     {
       name: "naren_sage",
