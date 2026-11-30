@@ -7,6 +7,23 @@ import drHananImage from "../assets/dr_hanan_derm.jpg";
 import arunAnnaduraiImage from "../assets/arunannadurai.jpg";
 import madhuKumareshImage from "../assets/madhu_kumaresh.jpg";
 import drSwatiImage from "../assets/dr.swati.jpg";
+import chenImage from "../assets/chen.jpg";
+import ramyajaImage from "../assets/ramyaja.jpg";
+import mahalakshmiImage from "../assets/mahalakshmi.jpg";
+import varifiedvaImage from "../assets/varifiedva.jpg";
+import narenImage from "../assets/naren.jpg";
+import karupattiImage from "../assets/karupatti.jpg";
+import diademImage from "../assets/diademstore.jpg";
+import nutritionistImage from "../assets/nutritionist.jpg";
+import choiceofsudhaImage from "../assets/choiceofsudha.jpg";
+import lokeshImage from "../assets/lokesh.jpg";
+import nishaaImage from "../assets/nishaa.jpg";
+import shreevarmaImage from "../assets/shreevarma.jpg";
+import growwithmaniImage from "../assets/growwithmani.jpg";
+import pothysImage from "../assets/pothys.jpg";
+import iamdoctorfarmerImage from "../assets/iamdoctorfarmer.jpg";
+import abinayaImage from "../assets/abinaya.jpg";
+import techwithkavithaImage from "../assets/techwithkavitha.jpg";
 
 export function StatementSection() {
   return (
@@ -105,7 +122,7 @@ export function UrgencySection() {
       growth: "135K",
       timeline: "3 months",
       initials: "DC",
-      // image: chen,
+      image: chenImage,
     },
     {
       name: "drramyaja_smiles",
@@ -118,7 +135,7 @@ export function UrgencySection() {
       timeline: "1.5 months",
       timelineIsIllustrative: true,
       initials: "DR",
-      image: ramyaja,
+      image: ramyajaImage,
     },
     {
       name: "drsmahalakshmi",
@@ -131,7 +148,7 @@ export function UrgencySection() {
       timeline: "100K in 17 reels",
       timelineIsIllustrative: true,
       initials: "DM",
-      image: mahalakshmi,
+      image: mahalakshmiImage,
     },
     {
       name: "varifiedva",
@@ -144,7 +161,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "VV",
-      image: varifiedva,
+      image: varifiedvaImage,
     },
     {
       name: "dr.manodarshini_manimaran",
@@ -157,7 +174,6 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "DM",
-      image: manodarshini,
     },
     {
       name: "naren_sage",
@@ -169,7 +185,7 @@ export function UrgencySection() {
       growth: "152K",
       timeline: "6 months",
       initials: "NS",
-      image: naren,
+      image: narenImage,
     },
     {
       name: "karupatti_murali",
@@ -182,7 +198,7 @@ export function UrgencySection() {
       timeline: "1 Month",
       timelineIsIllustrative: true,
       initials: "KM",
-      image: karupatti,
+      image: karupattiImage,
     },
     {
       name: "diademstore.in",
@@ -195,7 +211,7 @@ export function UrgencySection() {
       timeline: "100K in 30 reels",
       timelineIsIllustrative: true,
       initials: "DS",
-      image: diadem,
+      image: diademImage,
     },
     {
       name: "nutritionist_sandhyamanian",
@@ -208,7 +224,7 @@ export function UrgencySection() {
       timeline: "3 months",
       timelineIsIllustrative: true,
       initials: "NS",
-      image: nutritionist,
+      image: nutritionistImage,
     },
     {
       name: "suchitra_raghavan",
@@ -221,7 +237,6 @@ export function UrgencySection() {
       timeline: "1.5 months",
       timelineIsIllustrative: true,
       initials: "SR",
-      image: suchitra,
     },
     {
       name: "choice.of.sudha",
@@ -234,7 +249,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "CS",
-      image: choiceofsudha,
+      image: choiceofsudhaImage,
     },
     {
       name: "drlokesh_plasticsurgeon",
@@ -246,7 +261,7 @@ export function UrgencySection() {
       growth: "159K",
       timeline: "150 videos",
       initials: "DL",
-      image: lokesh,
+      image: lokeshImage,
     },
     {
       name: "dr_nishaa",
@@ -259,7 +274,7 @@ export function UrgencySection() {
       timeline: "100K in 25 reels",
       timelineIsIllustrative: true,
       initials: "DN",
-      image: nishaa,
+      image: nishaaImage,
     },
     {
       name: "shreevarma_tamil",
@@ -272,7 +287,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "ST",
-      image: shreevarma,
+      image: shreevarmaImage,
     },
     {
       name: "_growwithmani",
@@ -285,7 +300,7 @@ export function UrgencySection() {
       timeline: "2 months",
       timelineIsIllustrative: true,
       initials: "GM",
-      image: growwithmani,
+      image: growwithmaniImage,
     },
     {
       name: "dr.swati_nethaji",
@@ -310,7 +325,7 @@ export function UrgencySection() {
       timeline: "1 month",
       timelineIsIllustrative: true,
       initials: "PR",
-      image: pothys,
+      image: pothysImage,
     },
     {
       name: "iamdoctorfarmer",
@@ -323,7 +338,7 @@ export function UrgencySection() {
       timeline: "6 months",
       timelineIsIllustrative: true,
       initials: "DF",
-      image: iamdoctorfarmer,
+      image: iamdoctorfarmerImage,
     },
     {
       name: "Dr. Abinaya Vijayan",
@@ -335,7 +350,7 @@ export function UrgencySection() {
       growth: "171K",
       timeline: "29 reels",
       initials: "AV",
-      image: abinaya,
+      image: abinayaImage,
     },
     {
       name: "Tech with Kavitha",
@@ -348,7 +363,7 @@ export function UrgencySection() {
       timeline: "100K in 17 videos",
       timelineIsIllustrative: true,
       initials: "TK",
-      image: techwithkavitha,
+      image: techwithkavithaImage,
     },
   ];
   const [growthIndex, setGrowthIndex] = useState(19);
