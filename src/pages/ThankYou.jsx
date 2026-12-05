@@ -8,17 +8,13 @@ export default function ThankYou() {
   const submissionTracked = useRef(false);
 
   useEffect(() => {
-    if (
-      !application ||
-      submissionTracked.current ||
-      typeof window.fbq !== "function"
-    ) {
+    if (submissionTracked.current || typeof window.fbq !== "function") {
       return;
     }
 
     window.fbq("track", "SubmitApplication");
     submissionTracked.current = true;
-  }, [application]);
+  }, []);
 
   return (
     <div className="thank-you-page">
